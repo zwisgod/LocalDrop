@@ -1,0 +1,28 @@
+{
+  "name": "local-video-downloader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A polished local video download manager powered by yt-dlp and ffmpeg.",
+  "scripts": {
+    "dev": "concurrently -k \"npm:server\" \"npm:web\"",
+    "server": "node server/index.js",
+    "web": "vite --host 0.0.0.0 web",
+    "build": "vite build web",
+    "start": "node server/index.js",
+    "tui": "node server/tui.js",
+    "test": "node --test tests/*.test.js",
+    "test:integration": "node tests/integration-download.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.5"
+  }
+}

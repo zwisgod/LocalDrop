@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+web/dist/
+data/tasks.json
+data/settings.json
+downloads/
+.playwright-mcp/
+.playwright-cli/
+.tools/
+output/
+*.log
+*.part
+*.ytdl
